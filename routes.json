@@ -47,5 +47,13 @@
     "from": "RDG",
     "to": "WAT",
     "change": null
+  },
+  {
+    "id": "ger-rdg",
+    "name": "Gerrards Cross ↔ Reading",
+    "from": "GER",
+    "to": "RDG",
+    "change": "OXF",
+    "minConnectionMins": 2
   }
 ]
