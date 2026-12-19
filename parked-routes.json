@@ -44,5 +44,12 @@
     "from": "RDG",
     "to": "TWY",
     "change": null
+  },
+  {
+    "id": "kgx-cbg",
+    "name": "Kings Cross ↔ Cambridge",
+    "from": "KGX",
+    "to": "CBG",
+    "change": null
   }
 ]
