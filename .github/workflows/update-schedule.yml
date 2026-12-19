@@ -37,7 +37,13 @@ jobs:
   update-schedule:
     runs-on: ubuntu-latest
     steps:
+      # Always the latest main, not the triggering commit. A push run can
+      # wait in the concurrency queue while an earlier run commits to
+      # data/schedule.json; checking out github.sha would then start from a
+      # copy that predates that data and conflict on rebase (ger-rdg, 2026-12-19).
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
