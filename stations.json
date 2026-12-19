@@ -19,5 +19,7 @@
   "WAT": "London Waterloo",
   "TAP": "Taplow",
   "RIC": "Rickmansworth",
-  "MYB": "London Marylebone"
+  "MYB": "London Marylebone",
+  "ZFD": "Farringdon",
+  "ELS": "Elstree & Borehamwood"
 }
